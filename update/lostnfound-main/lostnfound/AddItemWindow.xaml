@@ -86,7 +86,7 @@
                     </StackPanel>
                     <StackPanel Grid.Column="2">
                         <TextBlock Text="Color" Foreground="Gray" FontSize="12"/>
-                        <TextBox x:Name="txtColor" Padding="6" Margin="0,2,0,0"/>
+                        <TextBox x:Name="txtColor" Padding="6" Margin="0,2,0,0" TextChanged="txtColor_TextChanged"/>
                     </StackPanel>
                 </Grid>
 
@@ -110,6 +110,6 @@
             </StackPanel>
         </Grid>
         <Label x:Name="id" Content="Id" Margin="35,259,0,167" HorizontalAlignment="Left" Grid.Row="1" RenderTransformOrigin="0.421,0.54"/>
-        <TextBlock x:Name="txtId" TextWrapping="Wrap" Text="TextBlock" Margin="0,285,417,131" Grid.Row="1"/>
+        <TextBox x:Name="txtId" TextWrapping="Wrap" Text="TextBox" Width="120" Margin="45,310,415,90" Grid.Row="1"/>
     </Grid>
 </Window>

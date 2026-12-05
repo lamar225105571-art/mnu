@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\user\\Downloads\\lostnfound-main (1)\\lostnfound-main\\lostnfound\\lostnfound.csproj": {}
+    "C:\\Users\\user\\Downloads\\update\\lostnfound-main\\lostnfound\\lostnfound.csproj": {}
   },
   "projects": {
-    "C:\\Users\\user\\Downloads\\lostnfound-main (1)\\lostnfound-main\\lostnfound\\lostnfound.csproj": {
+    "C:\\Users\\user\\Downloads\\update\\lostnfound-main\\lostnfound\\lostnfound.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\Downloads\\lostnfound-main (1)\\lostnfound-main\\lostnfound\\lostnfound.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Downloads\\update\\lostnfound-main\\lostnfound\\lostnfound.csproj",
         "projectName": "lostnfound",
-        "projectPath": "C:\\Users\\user\\Downloads\\lostnfound-main (1)\\lostnfound-main\\lostnfound\\lostnfound.csproj",
+        "projectPath": "C:\\Users\\user\\Downloads\\update\\lostnfound-main\\lostnfound\\lostnfound.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\Downloads\\lostnfound-main (1)\\lostnfound-main\\lostnfound\\obj\\",
+        "outputPath": "C:\\Users\\user\\Downloads\\update\\lostnfound-main\\lostnfound\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",

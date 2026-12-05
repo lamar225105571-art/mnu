@@ -1,7 +1,8 @@
-﻿using System;
+﻿using Microsoft.Win32;
+using System;
 using System.Windows;
+using System.Windows.Controls;
 using System.Windows.Media.Imaging;
-using Microsoft.Win32;
 
 namespace lostnfound
 {
@@ -57,9 +58,8 @@ namespace lostnfound
 
         private void btnSave_Click(object sender, RoutedEventArgs e)
         {
-
             string type;
-
+            
             if (rbLost.IsChecked == true)
             {
                 type = "Lost";
@@ -68,6 +68,19 @@ namespace lostnfound
             {
                 type = "Found";
             }
+
+
+            if(txtName.Text== ""|| cmbCategory.SelectedIndex==-1|| txtColor.Text==""||
+                txtLocation.Text=="" || txtDescription.Text == "" || txtId.Text=="" || !int.TryParse(txtId.Text.Trim(), out int id)) 
+            { MessageBox.Show("please enter the info."); 
+             MessageBox.Show("incorrect id");
+            }
+
+
+           
+               
+              
+            
 
             Item newItem = new Item(
                 int.Parse(txtId.Text),
@@ -78,7 +91,7 @@ namespace lostnfound
                 cmbCategory.Text,
                 txtColor.Text
             );
-
+            newItem.PhotoPath = photoPath;
 
             switch (cmbCategory.Text)
             {
@@ -87,12 +100,9 @@ namespace lostnfound
                 case "Wallets": App.Wallets.AddLast(newItem); break;
                 case "Keys": App.Keys.AddLast(newItem); break;
                 case "Other": App.Other.AddLast(newItem); break;
-                default:
-                    MessageBox.Show("Please select a category.");
-                    return;
             }
 
-
+            MessageBox.Show("insert successfully");
 
         }
 
@@ -112,6 +122,11 @@ namespace lostnfound
         }
 
         private void rbLost_Checked(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+        private void txtColor_TextChanged(object sender, TextChangedEventArgs e)
         {
 
         }

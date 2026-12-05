@@ -12,6 +12,8 @@ namespace lostnfound
         public string Location { get; set; }
         public string Description { get; set; }
 
+        public string? PhotoPath { get; set; }
+
         public Item(int id, string description, string name, string location, string type ,string category ,string colour)
         {
            Id= id;
@@ -21,6 +23,7 @@ namespace lostnfound
             Colour = colour;
             Location = location;
             Description=description;
+           
 
         }
 
